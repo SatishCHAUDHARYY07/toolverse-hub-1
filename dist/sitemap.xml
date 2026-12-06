@@ -1,11 +1,33 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://toolverse-hub-1.vercel.app/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/tools</loc><priority>0.8</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/articles</loc><priority>0.8</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/about</loc><priority>0.8</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/contact</loc><priority>0.8</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/privacy-policy</loc><priority>0.8</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/cookie-policy</loc><priority>0.8</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/disclaimer</loc><priority>0.8</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/terms-and-conditions</loc><priority>0.8</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/tools/emi-calculator</loc><priority>0.9</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/tools/sip-calculator</loc><priority>0.9</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/tools/gst-calculator</loc><priority>0.9</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/tools/age-calculator</loc><priority>0.9</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/tools/percentage-calculator</loc><priority>0.9</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/tools/loan-calculator</loc><priority>0.9</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/tools/pdf-merge</loc><priority>0.9</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/tools/pdf-split</loc><priority>0.9</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/tools/pdf-to-jpg</loc><priority>0.9</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/tools/jpg-to-pdf</loc><priority>0.9</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/tools/image-compressor</loc><priority>0.9</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/tools/image-resizer</loc><priority>0.9</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/tools/png-to-jpg</loc><priority>0.9</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/tools/word-counter</loc><priority>0.9</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/tools/case-converter</loc><priority>0.9</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/articles/how-to-calculate-home-loan-emi-and-save-interest</loc><priority>0.7</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/articles/power-of-compounding-in-sip-investments</loc><priority>0.7</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/articles/compress-images-for-web-performance-and-seo</loc><priority>0.7</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/articles/gst-inclusive-vs-exclusive-calculation-guide</loc><priority>0.7</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/articles/smart-pdf-workflows-for-students-and-teams</loc><priority>0.7</priority></url>
+  <url><loc>https://toolverse-hub-1-snowy.vercel.app/articles/word-count-readability-and-title-formatting-for-seo</loc><priority>0.7</priority></url>
 </urlset>

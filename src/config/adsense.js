@@ -14,6 +14,6 @@ export const SITE_INFO = {
  */
 export const ADSENSE_CONFIG = {
   enabled: false,
-  publisherId: 'ca-pub-0000000000000000',
+  publisherId: 'ca-pub-6695109826596567',
   defaultSlotId: '0000000000',
 };
