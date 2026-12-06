@@ -1,0 +1,21 @@
+{
+  "toolUses": {
+    "emi-calculator": 4821,
+    "sip-calculator": 4190,
+    "gst-calculator": 2840,
+    "age-calculator": 3650,
+    "percentage-calculator": 2510,
+    "loan-calculator": 2390,
+    "pdf-merge": 4482,
+    "pdf-split": 2780,
+    "pdf-to-jpg": 3520,
+    "jpg-to-pdf": 3110,
+    "image-compressor": 4310,
+    "image-resizer": 2940,
+    "png-to-jpg": 2630,
+    "word-counter": 3980,
+    "case-converter": 2450
+  },
+  "contacts": [],
+  "subscribers": []
+}
