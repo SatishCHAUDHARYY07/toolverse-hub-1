@@ -1,0 +1,31 @@
+# Query: Contact us
+# ContextLines: 1
+
+1 result - 1 file
+
+src\App.jsx:
+ <section className="contact-section section" id="contact">
+  <div className="contact-inner">
+    <div>
+      <div className="eyebrow">GET IN TOUCH</div>
+      <h2>Have a suggestion?</h2>
+      <p>We'd love to hear what tool would make your day easier.</p>
+
+      <p>
+        Email:{" "}
+        <a href="mailto:satishchaudharyy07@gmail.com">
+          satishchaudharyy07@gmail.com
+        </a>
+      </p>
+
+      <p>Location: Bhilai, Chhattisgarh, India</p>
+    </div>
+
+    <a
+      className="btn btn-primary"
+      href="mailto:satishchaudharyy07@gmail.com?subject=ToolVerse%20Hub%20Contact"
+    >
+      Contact us ↗
+    </a>
+  </div>
+</section>
