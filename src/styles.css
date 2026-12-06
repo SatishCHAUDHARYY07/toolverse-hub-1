@@ -4,3 +4,21 @@
 @media(max-width:1100px){.tools-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{padding-left:6vw;padding-right:6vw}.section{padding-left:6vw;padding-right:6vw}}
 @media(max-width:760px){.header{height:66px;padding:0 20px}.nav{display:none;position:absolute;top:65px;left:0;right:0;background:white;padding:18px 22px;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}.nav.open{display:flex}.header-button{display:none}.mobile-menu{display:block;color:#273248}.hero{grid-template-columns:1fr;padding:58px 25px 38px;gap:15px}.hero h1{font-size:47px;letter-spacing:-2.5px}.hero-copy>p{font-size:14px}.hero-visual{height:300px;transform:scale(.9);margin-top:-5px}.trust-strip{height:auto;padding:22px 15px;gap:15px;flex-wrap:wrap}.trust-strip div{gap:6px}.trust-strip b{font-size:17px}.trust-strip span{font-size:9px}.trust-strip i{height:20px}.section{padding-left:22px;padding-right:22px}.tools-section{padding-top:60px;padding-bottom:60px}.tools-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tool-card{padding:13px;min-height:185px}.tool-card h3{font-size:12px}.section-top{align-items:start}.section-top h2{font-size:28px}.category-tabs{gap:7px}.category-tabs button{padding:9px 10px;font-size:10px}.workspace{padding-bottom:60px}.tool-panel{padding:19px}.form-grid{grid-template-columns:1fr;gap:0}.why-section{padding:58px 0}.why-inner{grid-template-columns:1fr;gap:35px}.why-copy h2{font-size:40px}.contact-section{padding-top:48px;padding-bottom:48px}.footer{padding:20px 22px;flex-wrap:wrap}.footer>span{order:3;width:100%}}
 @media(max-width:390px){.tools-grid{grid-template-columns:1fr}.tool-card{min-height:160px}.hero h1{font-size:40px}.hero-search kbd{display:none}.trust-strip{gap:10px}.trust-strip i{display:none}.stats-grid{grid-template-columns:repeat(2,1fr)}}
+.contact-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 28px;
+  background: #172033;
+  color: white;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-button:hover {
+  background: #6655e8;
+  transform: translateY(-2px);
+}
