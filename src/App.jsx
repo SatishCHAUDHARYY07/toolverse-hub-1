@@ -165,6 +165,73 @@ export default function App() {
       <section className="contact-section section" id="contact"><div><div className="eyebrow">GET IN TOUCH</div><h2>Have a suggestion?</h2><p>We'd love to hear what tool would make your day easier.</p></div><a className="contact-button" href="mailto:hello@toolversehub.com?subject=ToolVerse%20Hub%20Suggestion">Contact us <span>↗</span></a></section>
     </main>
 
-    <footer className="footer"><a className="brand" href="#home"><span className="brand-symbol">T</span><span>ToolVerse <b>Hub</b></span></a><span>© {new Date().getFullYear()} ToolVerse Hub. All rights reserved.</span><a href="#home">Back to top ↑</a></footer>
-  </div>;
-}
+<footer className="site-footer" id="footer">
+  <div className="footer-container">
+
+    <div className="footer-column footer-brand">
+      <h2>ToolVerse <span>Hub</span></h2>
+      <p>
+        ToolVerse Hub provides free online calculators,
+        PDF tools, image utilities and text tools.
+        Simple, useful and easy-to-use tools for everyone.
+      </p>
+    </div>
+
+    <div className="footer-column">
+      <h3>Quick Links</h3>
+      <a href="#home">Home</a>
+      <a href="#tools">All Tools</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+
+    <div className="footer-column">
+      <h3>Legal</h3>
+      <a href="/privacy-policy.html">Privacy Policy</a>
+      <a href="/terms-and-conditions.html">Terms & Conditions</a>
+      <a href="/disclaimer.html">Disclaimer</a>
+    </div>
+
+    <div className="footer-column">
+      <h3>Support</h3>
+      <a href="#contact">Help Center</a>
+      <a href="#contact">Contact Support</a>
+      <a href="#contact">Feedback</a>
+    </div>
+
+  </div>
+
+  
+<footer className="footer" id="footer">
+  <div className="footer-container">
+
+    <div className="footer-column">
+      <h3>ToolVerse Hub</h3>
+      <p>
+        Free online tools for calculators, PDF,
+        images and text utilities.
+      </p>
+    </div>
+
+    <div className="footer-column">
+      <h3>Quick Links</h3>
+      <a href="#home">Home</a>
+      <a href="#tools">All Tools</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+
+    <div className="footer-column">
+      <h3>Legal</h3>
+      <a href="/privacy-policy.html">Privacy Policy</a>
+      <a href="/terms-and-conditions.html">Terms &amp; Conditions</a>
+      <a href="/disclaimer.html">Disclaimer</a>
+    </div>
+
+  </div>
+
+  <div className="footer-bottom">
+    <p>© 2026 ToolVerse Hub. All rights reserved.</p>
+  </div>
+</footer>
+

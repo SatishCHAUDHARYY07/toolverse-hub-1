@@ -21,4 +21,56 @@
 .contact-button:hover {
   background: #6655e8;
   transform: translateY(-2px);
+
+.footer {
+  background: #172033;
+  color: white;
+  padding: 55px 8% 20px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-column h3 {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.footer-column p,
+.footer-column a {
+  color: #b9c2d0;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.footer-column a:hover {
+  color: #8b7cff;
+}
+
+.footer-bottom {
+  border-top: 1px solid #354052;
+  margin-top: 40px;
+  padding-top: 20px;
+  text-align: center;
+  color: #b9c2d0;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
 }
